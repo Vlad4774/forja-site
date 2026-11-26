@@ -73,7 +73,7 @@ TERMS = [
     ("Who we are", [f"Forja is a workout logging app made by an individual developer based in Romania. Contact: {CONTACT}."]),
     ("Your account", [
         "You need an account to use Forja. You can create one with your email and a password, or sign in with Google. Keep your password private; you are responsible for activity on your account.",
-        "You can delete your account at any time from Profile → Account → Delete account.",
+        "You can delete your account at any time from Settings → Account → Delete account.",
     ]),
     ("Free version and Premium", [
         "Forja is free to use and shows ads. Workout logging, programs, the recommended plan and your full history are free. Forja Premium is an optional subscription that removes the ads and unlocks progress charts, strength ranks, the muscle map and muscle recovery.",
@@ -82,21 +82,21 @@ TERMS = [
     ]),
     ("Health", ["Forja gives general training suggestions (programs, weights, recovery estimates). It is not medical advice. Check with a doctor before starting a new exercise program, and stop if you feel pain."]),
     ("Acceptable use", ["Do not misuse the service: no attempts to access other people’s data, overload the servers or reverse-engineer the subscription."]),
-    ("Liability", ["The app is provided “as is”. To the extent allowed by law, we are not liable for injuries or for loss of data. Your workouts are saved to your account; you can also download a copy at any time (Profile → Account → Download my data)."]),
+    ("Liability", ["The app is provided “as is”. To the extent allowed by law, we are not liable for injuries or for loss of data. Your workouts are saved to your account; you can also download a copy at any time (Settings → Account → Download my data)."]),
     ("Changes", ["We may update these terms. Important changes will be announced in the app."]),
 ]
 
 PRIVACY = [
     ("What we collect", [
         "Account: your email address and a securely hashed password. If you sign in with Google, we receive your name, email address and profile picture from Google instead of a password.",
-        "Training data you enter: workouts, sets, programs, body weight and measurements, and the answers from the setup questions (goal, experience, injuries you choose to tell us about).",
+        "Training data you enter: workouts, sets, programs, body weight and measurements, and the answers from the setup questions (sex if you choose to give it, goal, experience, injuries you choose to tell us about).",
         "Subscription status from Google Play (through RevenueCat). We never see your card details.",
-        "In the free version: ads are shown by Google AdMob and its advertising partners (listed in the consent form). They use device identifiers (such as the advertising ID), your location (approximate from the IP address, or more precise only if you allow it in the consent form) and how you interact with ads. Personalised ads are shown only if you agree in the consent form; you can change your choice at any time in Profile → Ad choices.",
+        "In the free version: ads are shown by Google AdMob and its advertising partners (listed in the consent form). They use device identifiers (such as the advertising ID), your location (approximate from the IP address, or more precise only if you allow it in the consent form) and how you interact with ads. Personalised ads are shown only if you agree in the consent form; you can change your choice at any time in Settings → Ad choices.",
     ]),
     ("Why", ["To run the app (log you in, back up and sync your data between your phones, unlock Premium) and, in the free version, to show ads through Google AdMob. Your training data is never shared with advertisers and never sold."]),
     ("Sharing you choose", [
-        "Ranking (optional): if you join the ranking, other Forja users see the username you choose, an optional short description, your monthly and yearly workout count and volume, your ranks, level and ranking badges. Never your email. You can leave the ranking at any time.",
-        "Coaches (optional): if you accept an invitation from a personal trainer who uses Forja, that trainer can see your synced training data (workouts and sets, history, programs and routines, body weight and measurements, settings) and can send you routines and programs. Progress photos are never shared. You can stop sharing at any time in Profile → Coaching; the trainer loses access immediately.",
+        "Ranking (optional): if you join the ranking, other Forja users see the username you choose, an optional profile photo and short description, your monthly and yearly workout count and volume, your ranks, level and ranking badges. Never your email. You can leave the ranking at any time.",
+        "Coaches (optional): if you accept an invitation from a personal trainer who uses Forja, that trainer can see your synced training data (workouts and sets, history, programs and routines, body weight and measurements, settings) and can send you routines and programs. Progress photos are never shared. You can stop sharing at any time in Settings → Coaching; the trainer loses access immediately.",
     ]),
     ("Where it is stored", [
         "On your phone, and in your account on Supabase servers in the EU (Ireland). Data is sent over encrypted connections and each account can only read its own data, except what you choose to share (see above).",
@@ -104,7 +104,7 @@ PRIVACY = [
     ]),
     ("Permissions", ["Notifications (optional): only to show your running workout and rest timer in the notification bar. Files: only when you download your data yourself."]),
     ("Your rights (GDPR)", [
-        "You can see your data in the app, download a copy (Profile → Account → Download my data), correct it in the app, and delete your account and all its data permanently (Profile → Account → Delete account).",
+        "You can see your data in the app, download a copy (Settings → Account → Download my data), correct it in the app, and delete your account and all its data permanently (Settings → Account → Delete account).",
         f"For any other request, write to {CONTACT}. You can also complain to the Romanian data protection authority (ANSPDCP).",
     ]),
     ("Retention", ["We keep your data while your account exists. Deleting the account removes it from our servers."]),
@@ -147,7 +147,7 @@ page(
 <p class="lead">You can permanently delete your account and all its data at any time.</p>
 <h2>In the app</h2>
 <ol>
-  <li>Open Forja and go to <b>Profile → Account</b>.</li>
+  <li>Open Forja and go to <b>Settings → Account</b>.</li>
   <li>Tap <b>Delete account</b>, type <b>DELETE</b> to confirm.</li>
 </ol>
 <p>Optional: before deleting, tap <b>Download my data</b> on the same screen to keep a copy of your workouts.</p>
