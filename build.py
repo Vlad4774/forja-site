@@ -4,7 +4,7 @@ import html
 import pathlib
 
 CONTACT = "vladbaracut7@yahoo.com"
-UPDATED = "November 2026"
+UPDATED = "December 2026"
 OUT = pathlib.Path(__file__).parent
 
 LOGO = (
@@ -72,11 +72,11 @@ def sections(items):
 TERMS = [
     ("Who we are", [f"Forja is a workout logging app made by an individual developer based in Romania. Contact: {CONTACT}."]),
     ("Your account", [
-        "You need an account to use Forja. You can create one with your email and a password, or sign in with Google. Keep your password private; you are responsible for activity on your account.",
+        "You need an account to use Forja. You create one with your email and a password, then sign in with a code sent to your email, or with Google. The password protects changes to your account; keep it private. You are responsible for activity on your account.",
         "You can delete your account at any time from Settings → Account → Delete account.",
     ]),
     ("Free version and Premium", [
-        "Forja is free to use and shows ads. Workout logging, programs, the recommended plan and your full history are free. Forja Premium is an optional subscription that removes the ads and unlocks progress charts, strength ranks, the muscle map and muscle recovery.",
+        "Forja is free to use and shows ads. Workout logging, programs, the recommended plan and your full history are free. Forja Premium is an optional subscription that removes third-party ads and unlocks progress charts, the muscle map, muscle recovery and your history in numbers.",
         "Every new account gets Premium free for its first 30 days. No payment details are needed and nothing is charged; afterwards the app simply continues as the free version. The price of the subscription and any free trial are shown in Google Play, in your own currency, before you subscribe. The subscription renews automatically until you cancel.",
         "Payments, renewals and refunds are handled by Google Play. Cancel at least 24 hours before the trial or period ends to avoid the next charge: Google Play → Payments & subscriptions → Subscriptions.",
     ]),
@@ -89,20 +89,20 @@ TERMS = [
 PRIVACY = [
     ("What we collect", [
         "Account: your email address and a securely hashed password. If you sign in with Google, we receive your name, email address and profile picture from Google instead of a password.",
-        "Training data you enter: workouts, sets, programs, body weight and measurements, and the answers from the setup questions (sex if you choose to give it, goal, experience, injuries you choose to tell us about).",
+        "Training data you enter: workouts, sets, programs, body weight and measurements, and the answers from the setup questions (sex if you choose to give it, goal, experience, injuries you choose to tell us about, and the username you pick). These answers are stored in your account and used to build your plan, except your sex, which is used only for your strength ranks.",
         "Subscription status from Google Play (through RevenueCat). We never see your card details.",
-        "In the free version: ads are shown by Google AdMob and its advertising partners (listed in the consent form). They use device identifiers (such as the advertising ID), your location (approximate from the IP address, or more precise only if you allow it in the consent form) and how you interact with ads. Personalised ads are shown only if you agree in the consent form; you can change your choice at any time in Settings → Ad choices.",
+        "In the free version: ads are shown by Google AdMob and its advertising partners (listed in the consent form). They use device identifiers (such as the advertising ID), your location (approximate from the IP address, or more precise only if you allow it in the consent form) and how you interact with ads. Personalised ads are shown only if you agree in the consent form; in the free version you can change your choice at any time in Settings → Ad choices.",
     ]),
     ("Why", ["To run the app (log you in, back up and sync your data between your phones, unlock Premium) and, in the free version, to show ads through Google AdMob. Your training data is never shared with advertisers and never sold."]),
     ("Sharing you choose", [
-        "Ranking (optional): if you join the ranking, other Forja users see the username you choose, an optional profile photo and short description, your monthly and yearly workout count and volume, your ranks, level and ranking badges. Never your email. You can leave the ranking at any time.",
-        "Coaches (optional): if you accept an invitation from a personal trainer who uses Forja, that trainer can see your synced training data (workouts and sets, history, programs and routines, body weight and measurements, settings) and can send you routines and programs. Progress photos are never shared. You can stop sharing at any time in Settings → Coaching; the trainer loses access immediately.",
+        "Ranking (optional): if you join the ranking, other Forja users see the username you choose, an optional profile photo and short description, your workout count and volume, your weekly streak, your ranks, level and ranking badges. Never your email. You can leave the ranking at any time.",
+        "Coaches (optional): if you accept an invitation from a personal trainer who uses Forja, that trainer can see your synced training data (workouts and sets, history, programs and routines, body weight and measurements, settings) and can send you routines and programs. You can stop sharing at any time in Settings → Coaching; the trainer loses access immediately.",
     ]),
     ("Where it is stored", [
         "On your phone, and in your account on Supabase servers in the EU (Ireland). Data is sent over encrypted connections and each account can only read its own data, except what you choose to share (see above).",
         "Service providers: Supabase (database and login), Google (Sign in with Google), RevenueCat and Google Play (subscription), Google AdMob (ads in the free version), and an email provider for the verification codes.",
     ]),
-    ("Permissions", ["Notifications (optional): only to show your running workout and rest timer in the notification bar. Files: only when you download your data yourself."]),
+    ("Permissions", ["Notifications (optional): only to show your running workout and rest timer in the notification bar. Files: only when you download your data yourself. Health Connect (optional, Android, off by default): if you turn it on, Forja writes your workouts and body weight to Health Connect on your phone. It never reads anything from it, and you can turn it off at any time in Settings → Training. Photos: only when you pick a profile photo or save an image made by Forja."]),
     ("Your rights (GDPR)", [
         "You can see your data in the app, download a copy (Settings → Account → Download my data), correct it in the app, and delete your account and all its data permanently (Settings → Account → Delete account).",
         f"For any other request, write to {CONTACT}. You can also complain to the Romanian data protection authority (ANSPDCP).",
